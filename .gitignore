@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime-generated files
+EV_Battery_Status.json
+EV_Battery_Control.json
+EV_Battery_PLC_Command.json
+PLC_EV_Battery_Status.json
+EV_Battery_Traceability.csv
+
+# Environment variables
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store
